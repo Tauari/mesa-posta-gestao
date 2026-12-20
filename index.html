@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mesa Posta Gestão — sua planilha de vendas, do seu jeito</title>
+<meta name="description" content="Conte como é o seu negócio e receba uma planilha de encomendas, precificação e painel de vendas adaptada a ele.">
+<meta name="theme-color" content="#c2185b">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/app.css">
+<script type="importmap">{"imports":{"express":"./demo/express.js","node:sqlite":"./demo/sqlite.js","node:crypto":"./demo/crypto.js","node:util":"./demo/util.js","node:fs":"./demo/fs.js","node:url":"./demo/url.js","exceljs":"./demo/exceljs.js"}}</script>
+<script src="vendor/sql-wasm.js"></script>
+<meta name="robots" content="noindex">
+</head>
+<body class="landing">
+<div role="note" style="background:#2b2118;color:#fff;font:600 13px/1.4 system-ui,sans-serif;text-align:center;padding:8px 12px">Demonstração: seus dados ficam só neste aparelho. O Jev responde aos 3 exemplos prontos; um texto novo usa a montagem manual.</div>
+<a class="pular" href="#acesso">Pular para o login</a>
+<header class="l-topo">
+  <div class="l-wrap">
+    <p class="marca"><img src="icon.svg" alt="" width="32" height="32"> Mesa Posta <b>Gestão</b></p>
+    <h1>A planilha de encomendas que <em>se ajusta ao seu negócio</em></h1>
+    <p class="l-sub">Bolo, marmita, roupa, cosmético ou serviço: você conta como vende e a gente monta os controles, o painel e a precificação certos para você.</p>
+    <div class="l-ctas">
+      <a href="#acesso" class="btn btn-acao btn-grande" data-ir="cadastro">Criar minha conta grátis</a>
+      <a href="#acesso" class="btn btn-sec btn-grande" data-ir="entrar">Já tenho conta</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="l-wrap l-blocos" aria-label="Como funciona">
+    <article class="l-bloco">
+      <span class="l-num" aria-hidden="true">1</span>
+      <h2>Conte como você vende</h2>
+      <p>Escreva do seu jeito: o que vende, se aceita encomenda, se cobra sinal, se entrega. Nada de formulário comprido.</p>
+    </article>
+    <article class="l-bloco">
+      <span class="l-num" aria-hidden="true">2</span>
+      <h2>O Jev monta sua planilha</h2>
+      <p>Nosso assistente escolhe os módulos certos: encomendas, sinal, estoque, precificação, despesas e mais. Você revisa e ajusta.</p>
+    </article>
+    <article class="l-bloco">
+      <span class="l-num" aria-hidden="true">3</span>
+      <h2>Acompanhe tudo no painel</h2>
+      <p>Faturamento, o que falta receber, entregas da semana e preço sugerido. E quando quiser, baixe tudo em Excel.</p>
+    </article>
+  </section>
+
+  <section id="acesso" class="l-wrap l-acesso" aria-labelledby="t-acesso">
+    <div class="cartao acesso">
+      <h2 id="t-acesso">Acesse a ferramenta</h2>
+      <div class="seg" role="tablist" aria-label="Entrar ou criar conta">
+        <button type="button" role="tab" data-aba="entrar" aria-selected="true" aria-controls="form-entrar">Entrar</button>
+        <button type="button" role="tab" data-aba="cadastro" aria-selected="false" aria-controls="form-cadastro" tabindex="-1">Criar conta</button>
+      </div>
+
+      <form id="form-entrar" class="pilha" novalidate>
+        <div class="campo"><label for="e-email">E-mail</label>
+          <input id="e-email" name="email" type="email" autocomplete="email" required inputmode="email"></div>
+        <div class="campo"><label for="e-senha">Senha</label>
+          <div class="com-botao"><input id="e-senha" name="senha" type="password" autocomplete="current-password" required>
+          <button type="button" class="ver-senha" aria-pressed="false" aria-label="Mostrar senha">Mostrar</button></div></div>
+        <p class="erro-form" role="alert"></p>
+        <button type="submit" class="btn btn-acao btn-bloco">Entrar</button>
+      </form>
+
+      <form id="form-cadastro" class="pilha" novalidate hidden>
+        <div class="campo"><label for="c-nome">Seu nome</label>
+          <input id="c-nome" name="nome" autocomplete="name" required></div>
+        <div class="campo"><label for="c-email">E-mail</label>
+          <input id="c-email" name="email" type="email" autocomplete="email" required inputmode="email"></div>
+        <div class="campo"><label for="c-senha">Senha <small>(mínimo 8 caracteres)</small></label>
+          <div class="com-botao"><input id="c-senha" name="senha" type="password" autocomplete="new-password" minlength="8" required>
+          <button type="button" class="ver-senha" aria-pressed="false" aria-label="Mostrar senha">Mostrar</button></div></div>
+        <p class="erro-form" role="alert"></p>
+        <button type="submit" class="btn btn-acao btn-bloco">Criar conta e começar</button>
+      </form>
+    </div>
+  </section>
+</main>
+<footer class="l-rodape">Mesa Posta Gestão · feito para quem vende com carinho</footer>
+<script type="module" src="js/landing.js"></script>
+</body>
+</html>

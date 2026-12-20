@@ -1,0 +1,27 @@
+// Inline stroke icons (24×24, currentColor). Hand-drawn paths, no icon library.
+const P = {
+  painel: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
+  encomendas: '<path d="M4 7h16v13H4z"/><path d="M4 7l2-3h12l2 3M9 11h6"/>',
+  precificacao: '<path d="M3 12l9-9h8v8l-9 9z"/><circle cx="15.5" cy="8.5" r="1.5"/>',
+  estoque: '<path d="M3 7l9-4 9 4-9 4zM3 7v10l9 4 9-4V7M12 11v10"/>',
+  despesas: '<path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h4"/>',
+  lista_compras: '<path d="M6 6h15l-2 8H7zM6 6L5 3H2M8 20a1 1 0 100-2 1 1 0 000 2zM18 20a1 1 0 100-2 1 1 0 000 2z"/>',
+  clientes: '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0113 0M16 4.5a3.5 3.5 0 010 7M18 14a6 6 0 014 6"/>',
+  entregas: '<path d="M2 6h12v10H2zM14 10h4l3 3v3h-7"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/>',
+  comissao: '<circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/><path d="M19 5L5 19"/>',
+  agenda: '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
+  assinaturas: '<path d="M4 12a8 8 0 0114-5.3L20 9M20 4v5h-5M20 12a8 8 0 01-14 5.3L4 15M4 20v-5h5"/>',
+  fornecedores: '<path d="M3 21V9l6-4v4l6-4v4l6-4v16z"/><path d="M8 17h2M14 17h2"/>',
+  ajustes: '<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/>',
+  mais: '<circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/>',
+  editar: '<path d="M4 20h4L19 9l-4-4L4 16z"/>',
+  lixo: '<path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/>',
+  fechar: '<path d="M6 6l12 12M18 6L6 18"/>',
+  busca: '<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>',
+  mais_um: '<path d="M12 5v14M5 12h14"/>',
+  alerta: '<path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.5"/>',
+  baixar: '<path d="M12 3v12M7 10l5 5 5-5M4 21h16"/>',
+  sair: '<path d="M15 4h5v16h-5M10 8l-4 4 4 4M6 12h11"/>',
+  magica: '<path d="M4 20L16 8M14 4l1 2 2 1-2 1-1 2-1-2-2-1 2-1zM19 11l.7 1.3L21 13l-1.3.7L19 15l-.7-1.3L17 13l1.3-.7z"/>',
+};
+export const icone = (nome) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${P[nome] || '<circle cx="12" cy="12" r="4"/>'}</svg>`;
